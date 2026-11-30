@@ -437,6 +437,7 @@ Hands-on resources with working code and step-by-step attack execution — not j
 | **Depth Gives a False Sense of Privacy: LLM Internal States Inversion** | Dong, Meng, Zhu et al. | 2025 | USENIX Security 2025 | [2507.16372](https://arxiv.org/abs/2507.16372) |
 | **Exploring the Limits of Strong Membership Inference Attacks on Large Language Models** | Hayes, Shumailov et al. (Google DeepMind) | 2025 | — | [2505.18773](https://arxiv.org/abs/2505.18773) |
 | **SoK: Membership Inference Attacks on LLMs are Rushing Nowhere (and How to Fix It)** | Meeus et al. | 2024 | IEEE SaTML 2025 | [2406.17975](https://arxiv.org/abs/2406.17975) |
+| **ReCaLL: Membership Inference via Relative Conditional Log-Likelihoods** | Xie et al. | 2024 | EMNLP 2024 | [2406.15968](https://arxiv.org/abs/2406.15968) |
 | **Transferable Embedding Inversion Attack** | Huang et al. | 2024 | ACL 2024 | [2406.10280](https://arxiv.org/abs/2406.10280) |
 | **Logits of API-Protected LLMs Leak Proprietary Information** | Finlayson et al. | 2024 | — | [2403.09539](https://arxiv.org/abs/2403.09539) |
 | **Stealing Part of a Production Language Model** | Carlini et al. | 2024 | ICML 2024 | [2403.06634](https://arxiv.org/abs/2403.06634) |
