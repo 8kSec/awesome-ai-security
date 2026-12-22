@@ -453,6 +453,7 @@ Hands-on resources with working code and step-by-step attack execution — not j
 
 | Paper | Authors | Year | Conference / Venue | arXiv |
 |-------|---------|------|--------------------|-------|
+| **Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents** | El Yagoubi, Quintero & Al Mallah | 2026 | arXiv preprint | [2612.07857](https://arxiv.org/abs/2612.07857v2) |
 | **Sleeper Cell: Injecting Latent Malice Temporal Backdoors into Tool-Using LLMs** | Pallakonda et al. | 2026 | — | [2603.03371](https://arxiv.org/html/2603.03371v1) |
 | **MM-MEPA: Stealth Poisoning Attacks on Multimodal RAG via Image Metadata** | Edemacu & Shokri | 2026 | — | [2603.00172](https://arxiv.org/abs/2603.00172) |
 | **Agentic AI as a Cybersecurity Attack Surface: Runtime Supply Chain Threats** | Jiang et al. | 2026 | — | [2602.19555](https://arxiv.org/abs/2602.19555) |
