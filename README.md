@@ -963,7 +963,7 @@ Tools for isolating agent execution and enforcing policy over what agents can ac
 | **Wazuh** | Wazuh | Widely deployed open-source XDR/SIEM with ML-based anomaly detection, behavioral analysis, and AI-augmented alert triage. Fully self-hosted. | [github.com/wazuh/wazuh](https://github.com/wazuh/wazuh) |
 | **ThreatForest** | AWS Samples | Agentic threat modeling platform built on the Strands framework. Autonomously generates attack trees from repositories, maps steps to MITRE ATT&CK, and produces actionable mitigation recommendations. | [github.com/aws-samples/sample-agentic-attack-tree-generator](https://github.com/aws-samples/sample-agentic-attack-tree-generator) |
 | **claude-grc-plugin** | mlunato47 | Claude Code plugin for GRC work. 72+ reference files covering 15 frameworks (NIST 800-53, FedRAMP, ISO 27001, SOC 2), 24 slash commands, deep compliance domain knowledge. | [github.com/mlunato47/claude-grc-plugin](https://github.com/mlunato47/claude-grc-plugin) |
-| **Vigil SOC** | Vigil-SOC | Open-source security operations platform for AI agents. Real-time monitoring, threat detection, and incident response for AI-powered environments. | [github.com/Vigil-SOC/vigil](https://github.com/Vigil-SOC/vigil) |
+| **Vigil SOC** | Vigil-SOC | Open-source (Apache 2.0) agentic AI SOC. Specialist agents triage, investigate, hunt and respond over MCP integrations with Markdown workflows; response actions wait for analyst approval. Runs on local or hosted models. | [github.com/Vigil-SOC/vigil](https://github.com/Vigil-SOC/vigil) |
 
 ### Security-Specialized Models
 
